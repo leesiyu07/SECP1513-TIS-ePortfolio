@@ -37,5 +37,5 @@ Instead of letting students blindly copy complete answers from AI (which causes 
 
 ## 📎 Evidence
 - YouTube Video Link (embedded above)
-- Poster Photo
-- Submission PDF
+- Poster Photo[Poster Photo (AI_Math_Detective.jpeg)](./AI_Math_Detective.jpeg)
+- Submission PDF[Submission PDF (Assignment 1_Group 8.pdf)](./Assignment%201_Group%208.pdf)
