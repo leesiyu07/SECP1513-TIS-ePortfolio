@@ -1,2 +1,29 @@
-# SECP1513-TIS-ePortfolio
-My e-Portfolio for Technology and Information System (SECP1513) at UTM, documenting coursework and reflections.
+# Hi there, I'm Lee Si Yu 👋
+
+**First-year Computer Science (Graphics and Multimedia Software) Student at Universiti Teknologi Malaysia (UTM)**
+
+Welcome to my **SECP1513 (Technology and Information System) e-Portfolio**! This repository documents my coursework, lab activities, projects, and personal reflections throughout the semester.
+
+---
+
+## 🔗 Connect with Me
+- **LinkedIn:** [www.linkedin.com/in/lee-si-yu-164812446]
+- **GitHub:** [github.com/leesiyu07]
+
+---
+
+## 🎓 Profile Sections
+- **Education:** Bachelor of Computer Science (Graphics and Multimedia Software), Universiti Teknologi Malaysia (UTM)
+- **Current Courses:** Technology and Information System (SECP1513)
+- **Skills:** Problem Solving, Teamwork, Communication
+
+---
+
+## 📂 SECP1513 Assignments & Reflections
+| No. | Task / Activity | Folder / Link | Status |
+| :--- | :--- | :--- | :--- |
+| 1 | Assignment 1 - Industry Talk | (To be uploaded) | ⏳ |
+| 2 | Assignment 2 - Industry Visit | (To be uploaded) | ⏳ |
+| 3 | Lab - PC Assemble | (https://github.com/leesiyu07/SECP1513-PC-Assemble)
+| 4 | Assignment 3 - Academic Report | (To be uploaded) | ⏳ |
+| 5 | Project - Design Thinking (Low-Fidelity Prototype) | (To be uploaded) | ⏳ |
