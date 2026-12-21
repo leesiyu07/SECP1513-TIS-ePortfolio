@@ -31,5 +31,5 @@
 ---
 
 ## 📎 Evidence
-- [Assignment 2 Poster PDF (LEE SI YU_GROUP 8 ASSIGNMENT 2)]
+[Assignment 2 Poster PDF (LEE SI YU_GROUP 8 ASSIGNMENT 2.pdf)](./LEE%20SI%20YU_GROUP%208%20ASSIGNMENT%202.pdf)
 
